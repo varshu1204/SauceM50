@@ -11,6 +11,7 @@ public class DemoTest {
 	
 	{
 		System.out.println("Avatar");
+		System.out.println("Toxic");
 	}
 	
 	
